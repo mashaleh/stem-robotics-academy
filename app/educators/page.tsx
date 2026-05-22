@@ -68,7 +68,7 @@ export default function EducatorPDPage() {
             <div>
               <motion.div
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest border bg-purple-500/10 border-purple-500/30 text-purple-400 mb-5"
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1 }}
                 animate={{ opacity: 1, y: 0 }}
               >
                 <Award className="w-3 h-3" />
@@ -76,7 +76,7 @@ export default function EducatorPDPage() {
               </motion.div>
               <motion.h1
                 className="font-display text-4xl sm:text-5xl font-bold text-white leading-tight mb-4"
-                initial={{ opacity: 0, y: 30 }}
+                initial={{ opacity: 1 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.1 }}
               >
@@ -87,7 +87,7 @@ export default function EducatorPDPage() {
               </motion.h1>
               <motion.p
                 className="text-gray-400 text-lg max-w-xl"
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
               >
@@ -95,7 +95,7 @@ export default function EducatorPDPage() {
               </motion.p>
             </div>
 
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}>
+            <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}>
               <Link href="/" className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm">
                 <ArrowLeft className="w-4 h-4" />
                 Back to Academy
@@ -106,7 +106,7 @@ export default function EducatorPDPage() {
           {/* Track overview pills */}
           <motion.div
             className="mt-10 flex flex-wrap gap-3"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
@@ -160,7 +160,7 @@ export default function EducatorPDPage() {
               <motion.div
                 className={`relative rounded-2xl border p-7 mb-8 ${c.border} ${c.headerBg}`}
                 style={{ borderLeftWidth: '4px', borderLeftColor: c.hex }}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
               >
@@ -184,7 +184,7 @@ export default function EducatorPDPage() {
                 {courses.map((course, ci) => (
                   <motion.div
                     key={course.title}
-                    initial={{ opacity: 0, y: 20 }}
+                    initial={{ opacity: 1 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.07 * (ci % 6) }}
@@ -220,7 +220,7 @@ export default function EducatorPDPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 sm:p-12 flex flex-col sm:flex-row items-center gap-8"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
@@ -246,7 +246,7 @@ export default function EducatorPDPage() {
       {/* ── BOTTOM CTA ── */}
       <section className="py-20 border-t border-white/[0.06]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+          <motion.div initial={{ opacity: 1 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white mb-4">
               Build Your School&apos;s STEM Capacity
             </h2>

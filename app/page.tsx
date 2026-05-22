@@ -52,21 +52,21 @@ const GRADE_BANDS = [
     n: '01',
     label: 'Kindergarten – Grade 5',
     count: k5Count,
-    accent: '#22c55e',
+    accent: '#22D3EE',
     topics: ['STEM Exploration', 'LEGO Robotics', 'Scratch Coding', 'Space Science', 'AI Awareness'],
   },
   {
     n: '02',
     label: 'Grades 6–8',
     count: middleCount,
-    accent: '#f59e0b',
+    accent: '#A855F7',
     topics: ['Engineering Design', 'Smart Robotics', 'Python Foundations', 'IoT Systems', 'WRO & FLL Competition'],
   },
   {
     n: '03',
     label: 'Grades 9–12',
     count: highCount,
-    accent: '#ef4444',
+    accent: '#F97316',
     topics: ['AI & Machine Learning', 'Autonomous Robotics', 'XR Development', 'Space Engineering', 'Data Science'],
   },
 ]
@@ -115,7 +115,7 @@ export default function HomePage() {
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-7"
@@ -128,7 +128,7 @@ export default function HomePage() {
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.05 }}
             className="font-display font-bold tracking-tight text-4xl sm:text-5xl lg:text-6xl text-white leading-[1.1] mb-6"
@@ -148,7 +148,7 @@ export default function HomePage() {
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, delay: 0.12 }}
             className="font-body text-lg sm:text-xl max-w-2xl mx-auto mb-8 leading-relaxed"
@@ -160,7 +160,7 @@ export default function HomePage() {
           </motion.p>
 
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.18 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
@@ -206,7 +206,7 @@ export default function HomePage() {
           {STATS.map((s, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 14 }}
+              initial={{ opacity: 1 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-40px' }}
               transition={{ duration: 0.4, delay: i * 0.07 }}
@@ -236,7 +236,7 @@ export default function HomePage() {
       <section className="relative py-24 lg:py-28">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.5 }}
@@ -270,7 +270,7 @@ export default function HomePage() {
             {PATHWAYS.map((p, i) => (
               <motion.div
                 key={p.title}
-                initial={{ opacity: 0, y: 18 }}
+                initial={{ opacity: 1 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.45, delay: i * 0.07 }}
@@ -317,7 +317,7 @@ export default function HomePage() {
       <section className="relative py-20 lg:py-24" style={{ background: 'rgba(8,22,52,0.65)', backdropFilter: 'blur(8px)' }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.5 }}
@@ -342,7 +342,7 @@ export default function HomePage() {
             {GRADE_BANDS.map((b, i) => (
               <motion.div
                 key={b.n}
-                initial={{ opacity: 0, y: 18 }}
+                initial={{ opacity: 1 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.45, delay: i * 0.07 }}
@@ -399,7 +399,7 @@ export default function HomePage() {
       <section className="relative py-20 lg:py-24">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.5 }}
@@ -426,7 +426,7 @@ export default function HomePage() {
               return (
                 <motion.div
                   key={key}
-                  initial={{ opacity: 0, y: 16 }}
+                  initial={{ opacity: 1 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-60px' }}
                   transition={{ duration: 0.4, delay: i * 0.06 }}
@@ -470,7 +470,7 @@ export default function HomePage() {
       <section className="relative py-20 lg:py-24" style={{ background: 'rgba(8,22,52,0.65)', backdropFilter: 'blur(8px)' }}>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
             transition={{ duration: 0.5 }}
@@ -495,7 +495,7 @@ export default function HomePage() {
             {THEMES.map((t, i) => (
               <motion.div
                 key={t.title}
-                initial={{ opacity: 0, y: 18 }}
+                initial={{ opacity: 1 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.45, delay: i * 0.05 }}
@@ -525,7 +525,7 @@ export default function HomePage() {
       <section className="relative pb-24 lg:pb-32 pt-8">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 1 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-60px' }}
             transition={{ duration: 0.55 }}

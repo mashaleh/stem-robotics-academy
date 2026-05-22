@@ -52,11 +52,11 @@ body::before {
   /* light-streaks.svg is the top layer (radiating cyan beams), then the glows. */
   background-image:
     url('/light-streaks.svg'),
-    radial-gradient(ellipse 80% 60% at 50% 20%, rgba(0, 212, 255, 0.24)  0%, transparent 58%),
-    radial-gradient(ellipse 48% 54% at 5%  8%,  rgba(255, 154, 61, 0.16) 0%, transparent 52%),
-    radial-gradient(ellipse 64% 62% at 90% 92%, rgba(46, 124, 246, 0.22) 0%, transparent 58%),
-    radial-gradient(ellipse 40% 40% at 92% 14%, rgba(255, 77, 141, 0.10) 0%, transparent 50%),
-    radial-gradient(ellipse 30% 70% at 50% 0%,  rgba(93, 226, 255, 0.12) 0%, transparent 60%);
+    radial-gradient(ellipse 80% 60% at 50% 20%, rgba(0, 212, 255, 0.13)  0%, transparent 58%),
+    radial-gradient(ellipse 48% 54% at 5%  8%,  rgba(255, 154, 61, 0.09) 0%, transparent 52%),
+    radial-gradient(ellipse 64% 62% at 90% 92%, rgba(46, 124, 246, 0.12) 0%, transparent 58%),
+    radial-gradient(ellipse 40% 40% at 92% 14%, rgba(255, 77, 141, 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse 30% 70% at 50% 0%,  rgba(93, 226, 255, 0.07) 0%, transparent 60%);
   background-repeat: no-repeat;
   background-position: center top;
   background-size: cover;
