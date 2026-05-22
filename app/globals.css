@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep:      #06122E;
+  --bg-primary:   #0A1C42;
+  --bg-secondary: #0E2657;
+  --bg-card:      rgba(20, 50, 100, 0.18);
+  --border-card:  rgba(93, 226, 255, 0.12);
+
+  /* Electric-blue spectrum (from the robotics hero image) */
+  --cyan:        #00D4FF;
+  --cyan-bright: #5DE2FF;
+  --blue:        #2E7CF6;
+  --indigo:      #6366F1;
+  --orange:      #FF9A3D;  /* warm accent glow */
+  --pink:        #FF4D8D;  /* particle pink */
+  --green:       #3DE07A;  /* particle green */
+
+  --text-primary: #ffffff;
+  --text-muted:   rgba(220, 235, 255, 0.55);
+  --text-subtle:  rgba(200, 222, 255, 0.30);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #06122E;
+  color: #ffffff;
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Cosmic background painted once on a fixed layer (no scroll-repaint jank).
+   Layered electric-cosmos: radiating cyan streaks + central energy glow
+   + warm orange corner + deep blue depth + a hint of particle pink. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: #06122E;
+  /* light-streaks.svg is the top layer (radiating cyan beams), then the glows. */
+  background-image:
+    url('/light-streaks.svg'),
+    radial-gradient(ellipse 80% 60% at 50% 20%, rgba(0, 212, 255, 0.24)  0%, transparent 58%),
+    radial-gradient(ellipse 48% 54% at 5%  8%,  rgba(255, 154, 61, 0.16) 0%, transparent 52%),
+    radial-gradient(ellipse 64% 62% at 90% 92%, rgba(46, 124, 246, 0.22) 0%, transparent 58%),
+    radial-gradient(ellipse 40% 40% at 92% 14%, rgba(255, 77, 141, 0.10) 0%, transparent 50%),
+    radial-gradient(ellipse 30% 70% at 50% 0%,  rgba(93, 226, 255, 0.12) 0%, transparent 60%);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+
+/* ─── Grid texture (cyan-tinted) ─── */
+.grid-texture {
+  background-image:
+    linear-gradient(rgba(93, 226, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(93, 226, 255, 0.06) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ─── Gradient text — electric energy ─── */
+.gradient-text {
+  background: linear-gradient(120deg, #5DE2FF, #00D4FF, #2E7CF6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Glassmorphism card (blue glass) ─── */
+.card-glass {
+  background: rgba(20, 50, 100, 0.18);
+  border: 1px solid rgba(93, 226, 255, 0.12);
+  border-radius: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: border-color 0.3s ease, background 0.3s ease,
+              box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-glass:hover {
+  border-color: rgba(0, 212, 255, 0.5);
+  background: rgba(20, 50, 100, 0.30);
+  box-shadow: 0 0 28px rgba(0, 212, 255, 0.20), 0 12px 40px rgba(0, 0, 0, 0.5);
+  transform: translateY(-4px);
+}
+
+/* Warm-glow variant */
+.card-glass-warm:hover {
+  border-color: rgba(255, 154, 61, 0.5);
+  box-shadow: 0 0 28px rgba(255, 154, 61, 0.18), 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* ─── Glow text ─── */
+.glow-cyan {
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.55), 0 0 40px rgba(0, 212, 255, 0.28);
+}
+
+.glow-warm {
+  text-shadow: 0 0 20px rgba(255, 154, 61, 0.5), 0 0 40px rgba(255, 154, 61, 0.25);
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06122E;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00D4FF, #2E7CF6);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #5DE2FF, #3B82F6);
+}
+
+/* ─── Focus ring ─── */
+:focus-visible {
+  outline: 2px solid rgba(0, 212, 255, 0.6);
+  outline-offset: 2px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
