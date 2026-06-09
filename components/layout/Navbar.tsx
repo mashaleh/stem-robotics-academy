@@ -42,15 +42,18 @@ export default function Navbar() {
         transition={{ duration: 0.5 }}
         className="fixed top-0 inset-x-0 z-50 transition-all duration-300"
         style={{
-          background: scrolled ? 'rgba(6,18,46,0.92)' : 'rgba(6,18,46,0.55)',
-          backdropFilter: 'blur(24px)',
-          borderBottom: scrolled ? '1px solid rgba(0,212,255,0.18)' : '1px solid transparent',
+          background: scrolled
+            ? 'linear-gradient(90deg, #eef4ff 0%, #e6eefb 25%, rgba(22,44,96,0.95) 42%, rgba(13,30,72,0.95) 60%, rgba(42,24,80,0.95) 100%)'
+            : 'linear-gradient(90deg, #eef4ff 0%, #e8f0fc 25%, rgba(22,44,96,0.80) 42%, rgba(13,30,72,0.76) 60%, rgba(42,24,80,0.76) 100%)',
+          backdropFilter: 'blur(24px) saturate(150%)',
+          borderBottom: scrolled ? '1px solid rgba(0,212,255,0.22)' : '1px solid rgba(99,102,241,0.14)',
+          boxShadow: scrolled ? '0 10px 40px rgba(4,10,28,0.5)' : 'none',
         }}
       >
         {/* Back strip */}
         <div
           className="border-b"
-          style={{ borderColor: 'rgba(255,255,255,0.05)', background: 'rgba(0,0,0,0.15)' }}
+          style={{ borderColor: 'rgba(15,23,42,0.06)', background: 'transparent' }}
         >
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center h-8">
             {isHome ? (
@@ -59,7 +62,7 @@ export default function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-[11px] font-body font-semibold transition-all duration-200 hover:gap-2"
-                style={{ color: 'rgba(0,212,255,0.9)' }}
+                style={{ color: '#1d4ed8' }}
               >
                 <ArrowLeft className="w-3 h-3" />
                 Back to TechTelligence.ae
@@ -69,7 +72,7 @@ export default function Navbar() {
               <button
                 onClick={() => router.back()}
                 className="inline-flex items-center gap-1.5 text-[11px] font-body font-semibold transition-all duration-200 hover:gap-2"
-                style={{ color: 'rgba(93,226,255,0.9)' }}
+                style={{ color: '#2563eb' }}
               >
                 <ArrowLeft className="w-3 h-3" />
                 Back
@@ -84,7 +87,7 @@ export default function Navbar() {
             <Link href="/" className="flex items-center gap-4 flex-shrink-0">
               <div>
                 <NextImage
-                  src="/academy-logo.png"
+                  src="/dolphin-logo.png"
                   alt="STEM & Robotics Academy"
                   width={100}
                   height={100}
@@ -108,7 +111,7 @@ export default function Navbar() {
                   <p
                     className="text-[17px] font-body font-bold tracking-widest uppercase leading-none"
                     style={{
-                      background: 'linear-gradient(90deg, #5DE2FF 0%, #00D4FF 45%, #FF9A3D 100%)',
+                      background: 'linear-gradient(90deg, #1d4ed8 0%, #0891b2 45%, #EA580C 100%)',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
                       backgroundClip: 'text',
@@ -121,14 +124,14 @@ export default function Navbar() {
                 <div className="flex items-center gap-1.5 mt-1.5 leading-none">
                   <p
                     className="text-[11px] font-body font-semibold tracking-[0.18em] uppercase"
-                    style={{ color: '#5DE2FF' }}
+                    style={{ color: '#0E7490' }}
                   >
                     Academy
                   </p>
-                  <span style={{ color: 'rgba(93,226,255,0.4)', fontSize: '9px' }}>·</span>
+                  <span style={{ color: 'rgba(15,23,42,0.30)', fontSize: '9px' }}>·</span>
                   <p
                     className="text-[11px] font-body font-semibold tracking-[0.18em] uppercase"
-                    style={{ color: '#FF9A3D' }}
+                    style={{ color: '#EA580C' }}
                   >
                     K-12 Program
                   </p>
